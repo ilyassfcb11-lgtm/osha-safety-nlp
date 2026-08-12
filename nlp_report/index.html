@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>OSHA Safety Narrative NLP</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">ML / NLP case study</p>
+          <h1>OSHA Safety Narrative NLP</h1>
+          <p class="lede">
+            A text classifier that reads OSHA severe injury narratives and turns unstructured incident descriptions
+            into hazard families safety teams can prioritize.
+          </p>
+        </div>
+        <aside class="dataset-card">
+          <span>Official OSHA SIR data</span>
+          <strong>105,996 records</strong>
+          <small>Severe injury reports from Jan 2015 to Nov 2025</small>
+        </aside>
+      </section>
+
+      <section class="metrics">
+        <article>
+          <span>Text coverage</span>
+          <strong>90.4%</strong>
+          <p>Incidents tagged into a hazard family from narrative text.</p>
+        </article>
+        <article>
+          <span>Validation match</span>
+          <strong>71.9%</strong>
+          <p>Agreement with OSHA coded event family where comparison was possible.</p>
+        </article>
+        <article>
+          <span>Top hazard</span>
+          <strong>Falls</strong>
+          <p>40,666 narratives tagged as fall-related incidents.</p>
+        </article>
+        <article>
+          <span>Highest amputation risk</span>
+          <strong>Caught-in</strong>
+          <p>75.1% of caught-in / between tagged incidents included amputation.</p>
+        </article>
+      </section>
+
+      <section class="panel intro">
+        <p class="eyebrow">Project question</p>
+        <h2>Can incident narratives reveal safety priorities faster than reading every record manually?</h2>
+        <p>
+          OSHA publishes structured fields such as event type, body part, and injury nature. The narrative field adds
+          context in plain English. I used that text to build a simple, explainable NLP layer that groups incidents into
+          safety themes and checks the output against OSHA's coded event titles.
+        </p>
+      </section>
+
+      <section class="split">
+        <article class="panel">
+          <p class="eyebrow">Model approach</p>
+          <h2>Transparent text classifier</h2>
+          <p>
+            I cleaned each narrative, searched for hazard language, and assigned the strongest matching family.
+            This is intentionally explainable: a safety manager can see why a case was tagged without needing a black-box
+            model.
+          </p>
+          <div class="method-grid">
+            <span>Clean text</span>
+            <span>Score hazard keywords</span>
+            <span>Assign family</span>
+            <span>Compare to OSHA code</span>
+          </div>
+        </article>
+        <article class="panel dark">
+          <p class="eyebrow">Model note</p>
+          <h2>Why not just trust the text tag?</h2>
+          <p>
+            The narrative model is not replacing OSHA's official coding. It is a second lens for fast triage,
+            searchable incident review, and early pattern detection.
+          </p>
+        </article>
+      </section>
+
+      <section class="visual-grid">
+        <article class="chart-card wide">
+          <img src="assets/hazard_volume.svg" alt="Bar chart of OSHA narratives tagged by hazard family">
+        </article>
+        <article class="chart-card wide">
+          <img src="assets/amputation_risk.svg" alt="Bar chart of amputation rate by hazard family">
+        </article>
+        <article class="chart-card">
+          <img src="assets/sector_volume.svg" alt="Bar chart of severe injury narratives by sector">
+        </article>
+        <article class="chart-card">
+          <img src="assets/state_volume.svg" alt="Bar chart of top states in the OSHA sample">
+        </article>
+      </section>
+
+      <section class="panel">
+        <p class="eyebrow">What I would tell a safety team</p>
+        <div class="recommendations">
+          <article>
+            <span>01</span>
+            <h3>Separate frequency from severity.</h3>
+            <p>Falls are the largest narrative group, but caught-in / between incidents carry much higher amputation risk.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>Start with machine and guarding reviews.</h3>
+            <p>Manufacturing dominates the severe injury sample and has the highest amputation count.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>Use NLP as a triage layer.</h3>
+            <p>The classifier can route new narratives into review queues before a full manual safety analysis.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel">
+        <p class="eyebrow">Limitations</p>
+        <h2>Honest model boundaries</h2>
+        <p>
+          This is a rules-based NLP prototype. It works well for clear wording, but misses subtle narratives and cases
+          where one incident contains several hazards. A next version could use supervised learning with OSHA event codes
+          as labels, then compare precision and recall by hazard family.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

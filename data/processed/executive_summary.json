@@ -1,0 +1,16 @@
+{
+  "records": 105996,
+  "date_min": "2015-01-01",
+  "date_max": "2025-11-30",
+  "narratives_with_text": 105996,
+  "nlp_coverage": 0.9036944790369448,
+  "official_comparison_records": 90190,
+  "agreement_rate": 0.7191928151679787,
+  "hospitalizations": 86518,
+  "amputations": 27978,
+  "eye_losses": 35,
+  "top_hazard": "Falls",
+  "top_hazard_incidents": 40666,
+  "highest_amputation_hazard": "Caught in / between",
+  "highest_amputation_rate": 0.7510851162074804
+}

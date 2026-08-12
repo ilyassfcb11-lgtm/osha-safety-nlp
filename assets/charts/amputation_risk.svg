@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="460" viewBox="0 0 980 460">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="28" y="42" font-family="Inter, Arial" font-size="24" font-weight="800" fill="#101828">Amputation rate by text-tagged hazard</text>
+<text x="28" y="102.0" font-family="Inter, Arial" font-size="16" font-weight="700" fill="#344054">Caught in / between</text>
+<rect x="270" y="83.0" width="630" height="26" rx="13" fill="#edf2f7"/>
+<rect x="270" y="83.0" width="630.0" height="26" rx="13" fill="#f97316"/>
+<text x="910.0" y="102.0" font-family="Inter, Arial" font-size="15" font-weight="800" fill="#101828">75.1%</text>
+<text x="28" y="143.0" font-family="Inter, Arial" font-size="16" font-weight="700" fill="#344054">Struck by</text>
+<rect x="270" y="124.0" width="630" height="26" rx="13" fill="#edf2f7"/>
+<rect x="270" y="124.0" width="97.5" height="26" rx="13" fill="#f97316"/>
+<text x="377.5" y="143.0" font-family="Inter, Arial" font-size="15" font-weight="800" fill="#101828">11.6%</text>
+<text x="28" y="184.0" font-family="Inter, Arial" font-size="16" font-weight="700" fill="#344054">Falls</text>
+<rect x="270" y="165.0" width="630" height="26" rx="13" fill="#edf2f7"/>
+<rect x="270" y="165.0" width="44.2" height="26" rx="13" fill="#f97316"/>
+<text x="324.2" y="184.0" font-family="Inter, Arial" font-size="15" font-weight="800" fill="#101828">5.3%</text>
+<text x="28" y="225.0" font-family="Inter, Arial" font-size="16" font-weight="700" fill="#344054">Vehicle / transport</text>
+<rect x="270" y="206.0" width="630" height="26" rx="13" fill="#edf2f7"/>
+<rect x="270" y="206.0" width="33.4" height="26" rx="13" fill="#f97316"/>
+<text x="313.4" y="225.0" font-family="Inter, Arial" font-size="15" font-weight="800" fill="#101828">4.0%</text>
+<text x="28" y="266.0" font-family="Inter, Arial" font-size="16" font-weight="700" fill="#344054">Overexertion / strain</text>
+<rect x="270" y="247.0" width="630" height="26" rx="13" fill="#edf2f7"/>
+<rect x="270" y="247.0" width="26.8" height="26" rx="13" fill="#f97316"/>
+<text x="306.8" y="266.0" font-family="Inter, Arial" font-size="15" font-weight="800" fill="#101828">3.2%</text>
+<text x="28" y="307.0" font-family="Inter, Arial" font-size="16" font-weight="700" fill="#344054">Other / unclear</text>
+<rect x="270" y="288.0" width="630" height="26" rx="13" fill="#edf2f7"/>
+<rect x="270" y="288.0" width="26.2" height="26" rx="13" fill="#f97316"/>
+<text x="306.2" y="307.0" font-family="Inter, Arial" font-size="15" font-weight="800" fill="#101828">3.1%</text>
+<text x="28" y="348.0" font-family="Inter, Arial" font-size="16" font-weight="700" fill="#344054">Burns / fire</text>
+<rect x="270" y="329.0" width="630" height="26" rx="13" fill="#edf2f7"/>
+<rect x="270" y="329.0" width="3.4" height="26" rx="13" fill="#f97316"/>
+<text x="283.4" y="348.0" font-family="Inter, Arial" font-size="15" font-weight="800" fill="#101828">0.4%</text>
+<text x="28" y="389.0" font-family="Inter, Arial" font-size="16" font-weight="700" fill="#344054">Chemical / exposure</text>
+<rect x="270" y="370.0" width="630" height="26" rx="13" fill="#edf2f7"/>
+<rect x="270" y="370.0" width="2.1" height="26" rx="13" fill="#f97316"/>
+<text x="282.1" y="389.0" font-family="Inter, Arial" font-size="15" font-weight="800" fill="#101828">0.2%</text>
+</svg>

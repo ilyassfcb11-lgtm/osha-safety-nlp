@@ -1,0 +1,6 @@
+.DS_Store
+.venv/
+__pycache__/
+data/raw/*.csv
+data/raw/*.zip
+data/processed/osha_nlp_tagged_incidents.csv
